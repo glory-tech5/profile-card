@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<script>
+    /* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Card Container */
+.profile-card {
+    background: #ffffff;
+    width: 350px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.profile-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Header Cover Image Wrapper */
+.card-header {
+    height: 120px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.cover-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures the banner image scales nicely without stretching */
+}
+
+/* Main Body Details */
+.card-body {
+    padding: 0 24px 32px 24px;
+}
+
+.profile-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 4px solid #ffffff;
+    margin-top: -50px; /* Pulls avatar up to overlap the cover image */
+    position: relative;
+    object-fit: cover;
+    background-color: #e0e0e0;
+}
+
+.name {
+    font-size: 24px;
+    color: #2d3748;
+    margin-top: 12px;
+    font-weight: 600;
+}
+
+.title {
+    font-size: 14px;
+    color: #4a5568;
+    font-weight: 500;
+    margin-top: 4px;
+}
+
+.bio {
+    font-size: 14px;
+    color: #718096;
+    margin-top: 12px;
+    line-height: 1.5;
+}
+
+/* Stats Section */
+.stats {
+    display: flex;
+    justify-content: space-between;
+    margin: 24px 0;
+    padding: 16px 0;
+    border-top: 1px solid #edf2f7;
+    border-bottom: 1px solid #edf2f7;
+}
+
+.stat-box {
+    flex: 1;
+}
+
+.stat-number {
+    display: block;
+    font-size: 18px;
+    font-weight: 600;
+    color: #2d3748;
+}
+
+.stat-label {
+    font-size: 12px;
+    color: #a0aec0;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-top: 2px;
+}
+
+/* Call to Action Button */
+.follow-btn {
+    width: 100%;
+    padding: 12px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.follow-btn:hover {
+    background: #5a67d8;
+}
+</script>
+<body>
+
+    <div class="profile-card">
+        <!-- Top Cover Image -->
+        <div class="card-header">
+            <img src="https://via.placeholder.com/350x120" alt="Cover Image" class="cover-img">
+        </div>
+        
+        <!-- Profile Details -->
+        <div class="card-body">
+            <img src="https://via.placeholder.com/100" alt="Profile Picture" class="profile-img">
+            <h2 class="name">Alex Morgan</h2>
+            <p class="title">UI/UX Designer & Developer</p>
+            <p class="bio">Passionate about creating clean, accessible, and user-centric digital experiences.</p>
+            
+            <!-- Quick Stats -->
+            <div class="stats">
+                <div class="stat-box">
+                    <span class="stat-number">12.5k</span>
+                    <span class="stat-label">Followers</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number">482</span>
+                    <span class="stat-label">Following</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number">94</span>
+                    <span class="stat-label">Projects</span>
+                </div>
+            </div>
+            
+            <!-- Action Button -->
+            <button class="follow-btn">Follow</button>
+        </div>
+    </div>
+
+</body>
+</html>
